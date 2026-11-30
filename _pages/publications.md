@@ -6,6 +6,18 @@ author_profile: true
 
 ## Journal Articles
 
+<b>\[J11\] The Fronthaul Bottleneck: An Information-Theoretic Guide to Open RAN</b> <br>
+<b><u>J. Park</u></b>, N. Lee, A. Lozano, and R. W. Heath, Jr. <br>
+2027\. <span class="pub-badge in-preparation">In preparation</span>
+
+<b>\[J10\] What Is One More Wired Transmit Antenna Worth?</b> <br>
+<b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
+2026\. <span class="pub-badge in-preparation">In preparation</span>
+
+<b>\[J09\] Carbon-Aware Massive MIMO Base Stations With Chain Muting and Aging-Aware Storage</b> <br>
+<b><u>J. Park</u></b>, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
+2026\. <span class="pub-badge in-preparation">In preparation</span>
+
 <b>\[J08\] Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks</b> <br>
 S. Lee, <b><u>J. Park</u></b>, H. Park, and R. W. Heath, Jr. <br>
 2026\. <span class="pub-badge in-preparation">In preparation</span>
@@ -14,13 +26,13 @@ S. Lee, <b><u>J. Park</u></b>, H. Park, and R. W. Heath, Jr. <br>
 <b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
 <i>arXiv preprint</i>, 2026. <span class="pub-badge submitted">Submitted</span>
 
-<b>\[J06\] Carbon-Aware Joint Resource and Energy Scheduling for Cellular Base Stations</b> <br>
+<b>\[J06\] Carbon-Aware Battery Scheduling for Cellular Base Stations with Traffic-Driven Subband Activation</b> <br>
 <b><u>J. Park</u></b>, Y. Xie, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
-<i>arXiv preprint</i>, 2026. <span class="pub-badge submitted">Submitted</span>
+<i>arXiv preprint</i>, 2026. <span class="pub-badge under-revision">Under revision</span>
 
 <b>\[J05\] Energy Efficiency Optimization in Distributed MIMO vRAN via Cross-Layer Link Abstraction</b> <br>
 <b><u>J. Park</u></b>, C.-B. Chae, and R. W. Heath, Jr. <br>
-<i>arXiv preprint</i>, 2026. <span class="pub-badge submitted">Submitted</span>
+<i>arXiv preprint</i>, 2026. <span class="pub-badge under-revision">Under revision</span>
 
 <b>\[J04\] Broadcasting in Centimeter-Wave G-MIMO Communication Systems: Beam Shaping is All You Need</b> <br>
 B. Ning, Y. Xie, <b><u>J. Park</u></b>, S. Yang, W. Mei, E. Björnson, and R. W. Heath, Jr. <br>
