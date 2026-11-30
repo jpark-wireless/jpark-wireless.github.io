@@ -22,11 +22,11 @@ author_profile: true
 S. Lee, <b><u>J. Park</u></b>, H. Park, and R. W. Heath, Jr. <br>
 2026\. <span class="pub-badge in-preparation">In preparation</span>
 
-<b>\[J07\] Two-Timescale Receive Combining for Fronthaul-Constrained Uplink XL-MIMO with Visibility Regions</b> <br>
+<b>\[J07\] Two-Timescale Receive Combining for Fronthaul-Constrained Uplink XL-MIMO With Visibility Regions</b> <br>
 <b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
 <i>arXiv preprint</i>, 2026. <span class="pub-badge submitted">Submitted</span>
 
-<b>\[J06\] Carbon-Aware Battery Scheduling for Cellular Base Stations with Traffic-Driven Subband Activation</b> <br>
+<b>\[J06\] Carbon-Aware Battery Scheduling for Cellular Base Stations With Traffic-Driven Subband Activation</b> <br>
 <b><u>J. Park</u></b>, Y. Xie, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
 <i>arXiv preprint</i>, 2026. <span class="pub-badge under-revision">Under revision</span>
 
