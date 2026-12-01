@@ -14,13 +14,13 @@ author_profile: true
 <b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
 2026\. <span class="pub-badge in-preparation">In preparation</span>
 
-<b>\[J09\] Carbon-Aware Massive MIMO Base Stations With Chain Muting and Aging-Aware Storage</b> <br>
-<b><u>J. Park</u></b>, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
-2026\. <span class="pub-badge in-preparation">In preparation</span>
-
-<b>\[J08\] Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks</b> <br>
+<b>\[J09\] Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks</b> <br>
 S. Lee, <b><u>J. Park</u></b>, H. Park, and R. W. Heath, Jr. <br>
 2026\. <span class="pub-badge in-preparation">In preparation</span>
+
+<b>\[J08\] Carbon-Aware Massive MIMO Base Stations With Chain Muting and Aging-Aware Storage</b> <br>
+<b><u>J. Park</u></b>, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
+<i>arXiv preprint</i>, 2026. <span class="pub-badge submitted">Submitted</span>
 
 <b>\[J07\] Two-Timescale Receive Combining for Fronthaul-Constrained Uplink XL-MIMO With Visibility Regions</b> <br>
 <b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
