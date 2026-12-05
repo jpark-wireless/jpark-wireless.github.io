@@ -10,7 +10,7 @@ author_profile: true
 <b><u>J. Park</u></b>, N. Lee, A. Lozano, and R. W. Heath, Jr. <br>
 2027\. <span class="pub-badge in-preparation">In preparation</span>
 
-<b>\[J10\] What Is One More Wired Transmit Antenna Worth?</b> <br>
+<b>\[J10\] Finite-Rate Wired Helpers in MIMO Channels: Capacity and Incremental Rate</b> <br>
 <b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
 2026\. <span class="pub-badge in-preparation">In preparation</span>
 
