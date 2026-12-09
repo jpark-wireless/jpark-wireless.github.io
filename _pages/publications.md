@@ -26,13 +26,13 @@ S. Lee, <b><u>J. Park</u></b>, H. Park, and R. W. Heath, Jr. <br>
 <b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
 <i>arXiv preprint</i>, 2026. <span class="pub-badge submitted">Submitted</span>
 
-<b>\[J06\] Carbon-Aware Battery Scheduling for Cellular Base Stations With Traffic-Driven Subband Activation</b> <br>
-<b><u>J. Park</u></b>, Y. Xie, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
-<i>arXiv preprint</i>, 2026. <span class="pub-badge under-revision">Under revision</span>
-
-<b>\[J05\] Energy Efficiency Optimization in Distributed MIMO vRAN via Cross-Layer Link Abstraction</b> <br>
+<b>\[J06\] Energy Efficiency Optimization in Distributed MIMO vRAN via Cross-Layer Link Abstraction</b> <br>
 <b><u>J. Park</u></b>, C.-B. Chae, and R. W. Heath, Jr. <br>
 <i>arXiv preprint</i>, 2026. <span class="pub-badge under-revision">Under revision</span>
+
+<b>\[J05\] Carbon-Aware Battery Scheduling for Cellular Base Stations With Traffic-Driven Subband Activation</b> <br>
+<b><u>J. Park</u></b>, Y. Xie, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
+<i>IEEE Communications Letters</i>, 2026. <span class="pub-badge accepted">Accepted</span>
 
 <b>\[J04\] Broadcasting in Centimeter-Wave G-MIMO Communication Systems: Beam Shaping is All You Need</b> <br>
 B. Ning, Y. Xie, <b><u>J. Park</u></b>, S. Yang, W. Mei, E. Björnson, and R. W. Heath, Jr. <br>
