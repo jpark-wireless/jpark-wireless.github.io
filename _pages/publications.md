@@ -32,7 +32,7 @@ S. Lee, <b><u>J. Park</u></b>, H. Park, and R. W. Heath, Jr. <br>
 
 <b>\[J05\] Carbon-Aware Battery Scheduling for Cellular Base Stations With Traffic-Driven Subband Activation</b> <br>
 <b><u>J. Park</u></b>, Y. Xie, A. Ghosh, Y. Shi, and R. W. Heath, Jr. <br>
-<i>IEEE Communications Letters</i>, 2026. <span class="pub-badge accepted">Accepted</span>
+<i>IEEE Communications Letters</i>, early access, 2026. [DOI](https://doi.org/10.1109/LCOMM.2026.3763129)
 
 <b>\[J04\] Broadcasting in Centimeter-Wave G-MIMO Communication Systems: Beam Shaping is All You Need</b> <br>
 B. Ning, Y. Xie, <b><u>J. Park</u></b>, S. Yang, W. Mei, E. Björnson, and R. W. Heath, Jr. <br>
