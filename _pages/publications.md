@@ -12,7 +12,7 @@ author_profile: true
 
 <b>\[J10\] Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks</b> <br>
 S. Lee, <b><u>J. Park</u></b>, H. Park, and R. W. Heath, Jr. <br>
-2026\. <span class="pub-badge in-preparation">In preparation</span>
+2026\. <span class="pub-badge submitted">Submitted</span>
 
 <b>\[J09\] Finite-Rate Wired Helpers in MIMO Channels: Capacity and Incremental Rate</b> <br>
 <b><u>J. Park</u></b> and R. W. Heath, Jr. <br>
